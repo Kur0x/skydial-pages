@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>隐私政策 — SkyDial</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1d1d1f;
+      --muted: #6e6e73;
+      --card: #f5f5f7;
+      --accent: #0071e3;
+      --border: #d2d2d7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --fg: #f5f5f7;
+        --muted: #a1a1a6;
+        --card: #1c1c1e;
+        --accent: #2997ff;
+        --border: #38383a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 32px;
+    }
+    h1 { font-size: 2rem; margin: 0 0 8px; }
+    h2 { font-size: 1.3rem; margin-top: 32px; }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    .card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 18px 22px;
+      margin: 20px 0;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    nav { margin-bottom: 16px; font-size: 0.92rem; }
+    hr { border: none; border-top: 1px solid var(--border); margin: 48px 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav><a href="./">← 返回技术支持 / Back to Support</a></nav>
+    <header>
+      <h1>隐私政策 / Privacy Policy</h1>
+      <div class="meta">应用名称：SkyDial &nbsp;|&nbsp; 开发者：Qihang Duan &nbsp;|&nbsp; 生效日期：2026年12月30日</div>
+    </header>
+
+    <div class="card">
+      <strong>核心承诺：</strong>SkyDial 是一款在飞行途中也能使用的离线地图与飞行仪表应用。<strong>我们不收集、不存储、不上传、不出售您的任何个人数据</strong>。应用不包含任何网络请求代码，不集成任何第三方广告、统计或分析 SDK，也不进行跨应用追踪。
+    </div>
+
+    <h2>1. 数据存储</h2>
+    <ul>
+      <li><strong>完全本地：</strong>您的偏好设置（仪表外观、卡片排序、单位制、语言、气压拨正值、开关选项、已选目的地机场）以及当前航班的高度/速度变化曲线通过系统 UserDefaults 保存在设备本地；实时飞行航迹点仅保存在设备内存中。任何数据都不会离开您的设备。</li>
+      <li><strong>无云端、无账号：</strong>应用没有账号系统，不包含 iCloud 同步，也不会把任何数据发送到开发者或第三方服务器。</li>
+      <li><strong>删除数据：</strong>在应用内点击「设置 → 重置飞行记录」即可清除本次飞行统计与高度/速度历史曲线；直接删除应用即可清除全部本地设置与数据。</li>
+      <li><strong>离线地图数据：</strong>地图底图、城市与中英文机场数据随应用安装包一起提供，全部源自公有领域数据集（Natural Earth、OurAirports），使用时无需联网。</li>
+    </ul>
+
+    <h2>2. 系统权限与传感器使用说明</h2>
+    <p>以下权限与传感器均仅在您关闭「演示飞行」、即使用真实飞行数据时启用，所有数据处理与到达时间（ETA）建模均在设备端本地完成：</p>
+    <ul>
+      <li><strong>位置服务（CoreLocation）：</strong>用于获取 GPS 地速、GPS 高度、经纬度、航迹、磁航向，并在本地计算最近机场与目的地预计到达时间。仅在您使用应用期间请求「使用期间」权限；如果您在设置中开启「后台记录航迹」，则允许在锁屏后继续记录航迹（状态栏会显示蓝色定位指示），您可以随时在系统设置中关闭。（注：在部分设备上首次启用系统定位服务时，iOS 系统底层可能会因 A-GPS 辅助搜星机制询问“无线数据”权限；SkyDial 本身没有任何联网代码，您选择不允许网络权限也不会影响任何功能。）</li>
+      <li><strong>运动与健身（CoreMotion）：</strong>读取陀螺仪、加速度计与设备姿态，用于显示俯仰角、横滚角、动态加速度（G 值）并提供人工地平仪。</li>
+      <li><strong>气压计（CMAltimeter）：</strong>读取大气压力与相对高度，用于气压高度与座舱高度显示。气压计为免授权传感器，不涉及定位或身份信息。</li>
+    </ul>
+
+    <h2>3. 免责声明</h2>
+    <p>SkyDial 仅用于飞行体验与娱乐参考，不是经认证的航空仪表，<strong>不可用于飞行导航、飞行操纵或任何航空决策</strong>。请始终以飞机上的官方仪表与机组指示为准。</p>
+
+    <h2>4. 第三方服务与追踪</h2>
+    <p>SkyDial 不包含任何第三方广告网络、用户行为统计 SDK 或跨应用追踪机制，不会收集设备广告标识符（IDFA），也不会与任何第三方共享数据。</p>
+
+    <h2>5. 儿童隐私</h2>
+    <p>由于我们不收集任何个人数据，SkyDial 不会收集或处理儿童的个人信息。</p>
+
+    <h2>6. 联系我们</h2>
+    <p>如您对本隐私政策有任何疑问或建议，请通过邮件联系开发者：<a href="mailto:skydial@kurox.cn">skydial@kurox.cn</a></p>
+
+    <hr>
+
+    <h1>Privacy Policy (English)</h1>
+    <div class="meta">App: SkyDial &nbsp;|&nbsp; Developer: Qihang Duan &nbsp;|&nbsp; Effective Date: December 30, 2026</div>
+
+    <div class="card">
+      <strong>Our Commitment:</strong> SkyDial is an offline map and flight instrument app that works even in airplane mode. <strong>We do not collect, store on external servers, transmit, or sell any of your personal data.</strong> The app contains no networking code and no third-party advertising, analytics, or tracking SDKs.
+    </div>
+
+    <h2>1. Data Storage</h2>
+    <ul>
+      <li><strong>On-Device Only:</strong> Your preferences (panel style, card order, unit system, language, altimeter setting, toggles, selected destination airport) and the current flight's altitude/speed history curve are stored locally via system UserDefaults. Live flight trail points live in device memory. Nothing ever leaves your device.</li>
+      <li><strong>No Accounts, No Cloud:</strong> SkyDial has no account system, no iCloud sync, and never sends data to the developer or any third-party server.</li>
+      <li><strong>Deleting Data:</strong> Tap "Reset flight log" in Settings to clear current flight statistics and altitude/speed history, or delete the app to remove all local settings and data.</li>
+      <li><strong>Offline Map Data:</strong> Base map, city, and bilingual airport data are bundled with the app from public-domain datasets (Natural Earth, OurAirports) and require no network connection.</li>
+    </ul>
+
+    <h2>2. System Permissions &amp; Sensors</h2>
+    <p>The following permissions and sensors are used only when Demo Flight is turned off (i.e. when showing live flight data). All processing and flight-profile ETA modeling happen entirely on-device:</p>
+    <ul>
+      <li><strong>Location (CoreLocation):</strong> Used for GPS ground speed, GPS altitude, coordinates, track, magnetic heading, nearest airport lookup, and on-device destination ETA modeling. Only "When In Use" access is requested while you use the app. If you enable "Record in background", the app may keep recording your trail while the screen is locked (a blue location indicator appears in the status bar). You can turn this off at any time in system Settings.</li>
+      <li><strong>Motion &amp; Fitness (CoreMotion):</strong> Reads the gyroscope, accelerometer, and device attitude to show pitch, roll, g-force, and the artificial horizon.</li>
+      <li><strong>Barometer (CMAltimeter):</strong> Reads atmospheric pressure and relative altitude for barometric and cabin altitude readouts. The barometer requires no permission and involves no location or identity data.</li>
+    </ul>
+
+    <h2>3. Disclaimer</h2>
+    <p>SkyDial is for flight tracking and fun only. It is not a certified aviation instrument and <strong>must not be used for navigation, piloting, or any aeronautical decision-making</strong>. Always rely on the aircraft's official instruments and crew instructions.</p>
+
+    <h2>4. Third-Party Services &amp; Tracking</h2>
+    <p>SkyDial contains no third-party ad networks, analytics SDKs, or cross-app tracking. It does not collect the advertising identifier (IDFA) and shares no data with third parties.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>Because we collect no personal data at all, SkyDial does not collect or process personal information from children.</p>
+
+    <h2>6. Contact</h2>
+    <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:skydial@kurox.cn">skydial@kurox.cn</a>.</p>
+  </div>
+</body>
+</html>
